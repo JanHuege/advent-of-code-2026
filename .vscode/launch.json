@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "AllDays",
+      "request": "launch",
+      "mainClass": "AllDays",
+      "projectName": "aoc-2026"
+    }
+  ]
+}
