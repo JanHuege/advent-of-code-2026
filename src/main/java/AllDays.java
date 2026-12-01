@@ -1,18 +1,4 @@
-import java.io.IOException;
-import java.net.URISyntaxException;
-
 import de.huege.day1.Day01Solver;
-import de.huege.day2.Day02Solver;
-import de.huege.day3.Day03Solver;
-import de.huege.day4.Day04Solver;
-import de.huege.day5.Day05Solver;
-import de.huege.day6.Day06Solver;
-import de.huege.day7.Day07Solver;
-import de.huege.day8.Day08Solver;
-import de.huege.day9.Day09Solver;
-import de.huege.day10.Day10Solver;
-import de.huege.day11.Day11Solver;
-import de.huege.day12.Day12Solver;
 import de.huege.helpers.Day;
 
 void main() {
