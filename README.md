@@ -3,7 +3,7 @@
 ```
 mvn package
 
-java -jar target/aoc-2025-1.0-SNAPSHOT.jar 
+java -jar target/aoc-2026-1.0-SNAPSHOT.jar 
 ```
 
 # Language
