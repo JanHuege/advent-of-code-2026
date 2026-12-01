@@ -8,7 +8,7 @@ java -jar target/aoc-2026-1.0-SNAPSHOT.jar
 
 # Language
 
-Using Java 23 with preview features turned on. For more info please refer to `.devcontainers/devcontainer.json`
+Using Java 26
 
 # Links
 
