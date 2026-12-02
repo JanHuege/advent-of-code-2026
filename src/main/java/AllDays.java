@@ -1,8 +1,10 @@
 import de.huege.day1.Day01Solver;
+import de.huege.day2.Day02Solver;
 import de.huege.helpers.Day;
 
 void main() {
     solveDay(new Day01Solver());
+    solveDay(new Day02Solver());
 }
 
 void solveDay(Day day) {
